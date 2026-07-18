@@ -1,5 +1,5 @@
 # 💫 About Me:
-Full Stack Software Engineer specializing in Java, Spring Boot, and cloud-native architectures. Experienced in building scalable backend services, responsive React frontends, and deploying event-driven serverless solutions on AWS (Lambda, S3, SES). Hand-on experience containerizing applications with Docker and orchestrating deployments using Kubernetes. Deeply focused on clean code, mastering Data Structures & Algorithms (DSA), and building robust Jenkins CI/CD pipelines to deliver highly reliable, production-ready systems.
+Full Stack Engineer. Building & shipping production-ready Java, Spring Boot & React systems. Orchestrating cloud-native apps via Docker, K8s & Jenkins.
 
 
 ## 🌐 Socials:
